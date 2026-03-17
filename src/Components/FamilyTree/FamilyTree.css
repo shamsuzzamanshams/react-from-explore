@@ -1,0 +1,10 @@
+.Family-Tree div{
+	border: 2px solid tan;
+	margin: 20px;
+	padding: 10px;
+	border-radius: 15px;
+}
+
+.flex{
+	display: flex;
+}
